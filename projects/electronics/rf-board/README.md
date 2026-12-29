@@ -21,16 +21,17 @@ Each chip contained **nine arrays of 14 sensors**, for a total of 126 suspended 
 
 ## From model to prototype
 
-I modeled the sensors, microwave cavities and signal mixers in MATLAB and LTspice. The simulations allowed me to study how the readout circuit would behave before assembly.
+I modeled the sensors, microwave cavities and signal mixers in MATLAB and LTspice. The simulations allowed me to study how the readout circuit would behave in the current system and later in the new design before assembly.
 
 ![LTspice model of the readout circuit.](../../../assets/06.jpg)
 
-*LTspice model of the readout circuit.*
+*LTspice model of the readout circuit of original system of manual assembly.*
+
 ![Breadboard setup used during prototyping.](../../../assets/05.jpg)
 
 *Breadboard setup used during prototyping.*
 
-I designed a controlled-impedance printed circuit board (PCB) in KiCad and integrated an **Arduino-controlled 16:1 multiplexer**. The operator could select any of the nine arrays while keeping the chip connected.
+I designed a controlled-impedance (50 Ohms) printed circuit board (PCB) in KiCad and integrated an **Arduino-controlled 16:1 multiplexer**. The operator could select any of the nine arrays while keeping the chip connected.
 
 ![PCB component placement and trace routing.](../../../assets/10.jpg)
 
