@@ -19,6 +19,7 @@ I wrote **more than 15 procedures and technical reports** to guide assembly and 
 ![Installing hardware inside the capsule.](../../../assets/12.jpg)
 
 *Installing hardware inside the capsule.*
+
 ![Internal assemblies and wiring during integration.](../../../assets/13.jpg)
 
 *Internal assemblies and wiring during integration.*
