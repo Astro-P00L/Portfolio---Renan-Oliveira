@@ -31,6 +31,7 @@ I installed external accelerometers to measure how the structure responded durin
 ![Moving the capsule into position for testing.](../../../assets/14.jpg)
 
 *Moving the capsule into position for testing.*
+
 ![Structural test setup at the Airbus facility in Toulouse.](../../../assets/15.jpg)
 
 *Structural test setup at the Airbus facility in Toulouse.*
