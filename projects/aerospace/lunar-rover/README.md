@@ -23,13 +23,13 @@ I designed motor-control and communications boards in KiCad. I soldered surface-
 
 ## Testing the drive system
 
-I designed a motor test fixture in Fusion 360 to evaluate torque and dynamic response. I also set up a GitLab workflow so the electronics and embedded software teams could track changes during integration.
+I tested and supported the electronics  team analyzing the drive system.
 
 ![Wiring and instrumentation on the motor test bench.](../../../assets/02.jpg)
 
 *Wiring and instrumentation on the motor test bench.*
 
-**Team milestone** — Within six months, we demonstrated autonomous movement in a test environment and validated the rover’s basic electronics architecture.
+**Team milestone** — Within six months, we demonstrated autonomous movement in a test environment and validated the rover’s electronics architecture.
 
 ---
 
