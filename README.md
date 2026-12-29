@@ -6,7 +6,7 @@
 
 I design circuits, integrate hardware and build software to analyze test data. In Munich, I helped integrate a spacecraft, developed a radio-frequency board for nanosensor measurements and designed motor-control electronics for a lunar rover.
 
-I want to help build the hardware that robots and astronauts will need to work on the Moon over the long term.
+I want to help build the hardware that robots and astronauts will need to work on the Moon and space.
 
 ## Aerospace & robotics
 
