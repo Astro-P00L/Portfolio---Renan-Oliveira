@@ -12,7 +12,7 @@ I developed a program to process recorded measurements and help engineers identi
 
 ## Outcome
 
-The team used the program to review **more than 150 hours of experimental data**. It sped up the investigation of potential faults, even during the longest test runs.
+I used the program to review **more than 150 hours of experimental data**. It sped up the investigation of potential faults, even during the longest test runs. With this analysis, I could properly assess the propulsion system and guarantee the team and stakeholders that the system was flight ready.
 
 [Explore the Mission Possible integration and test campaign](../mission-possible/README.md)
 
