@@ -40,7 +40,7 @@ Durante a campanha, também desenvolvi um [programa para analisar mais de 150 ho
 
 ## Voo de demonstração
 
-A campanha de solo da qual participei ocorreu em 2024. Em 23 de junho de 2025, a Mission Possible foi lançada de Vandenberg, na Califórnia. A cápsula realizou operações em órbita e uma reentrada controlada. A equipe perdeu contato a 26 km de altitude, e a cápsula não foi recuperada.
+A campanha de solo da qual participei ocorreu em 2024. Em 23 de junho de 2025, a Mission Possible foi lançada de Vandenberg, na Califórnia. A cápsula realizou operações em órbita e uma reentrada controlada. A equipe perdeu contato a 26 km de altitude, e a cápsula não pôde ser recuperada.
 
 [Comunicado da The Exploration Company sobre o voo](https://www.exploration.space/blog/mission-possible-re-entry-milestone-achieved-for-europes-reusable-spaceflight)
 

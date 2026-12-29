@@ -24,13 +24,13 @@ Projetei no KiCad as placas de controle dos motores e de comunicação. Soldei c
 
 ## Testes do sistema de tração
 
-Projetei no Fusion 360 uma bancada para avaliar o torque e a resposta dinâmica dos motores. Também organizei o fluxo de desenvolvimento no GitLab para que as equipes de eletrônica e software embarcado pudessem rastrear alterações durante a integração.
+Realizei testes no sistema de tração e ajudei a equipe de eletrônica a analisar seu desempenho.
 
 ![Cabeamento e instrumentação da bancada de testes.](../../../assets/02.jpg)
 
 *Cabeamento e instrumentação da bancada de testes.*
 
-**Resultado da equipe** — Em seis meses, demonstramos a mobilidade autônoma do protótipo em ambiente de testes e validamos a arquitetura eletrônica básica do veículo.
+**Resultado da equipe** — Em seis meses, demonstramos a mobilidade autônoma do protótipo em ambiente de testes e validamos a arquitetura eletrônica do veículo.
 
 ---
 

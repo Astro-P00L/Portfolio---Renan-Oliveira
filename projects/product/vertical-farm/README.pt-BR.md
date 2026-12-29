@@ -18,10 +18,6 @@ Pesquisei possíveis compradores e entrevistei usuários em potencial sobre as n
 
 *Área de trabalho do robô e estrutura vertical de cultivo.*
 
-![Suportes das plantas e equipamentos instalados na estrutura do protótipo.](../../../assets/20.jpg)
-
-*Suportes das plantas e equipamentos instalados na estrutura do protótipo.*
-
 ## Apresentação da proposta
 
 Apresentamos o conceito técnico e sua aplicação comercial. As entrevistas forneceram uma primeira indicação do interesse dos clientes. O passo seguinte seria medir a produtividade e os custos operacionais em um teste de campo.

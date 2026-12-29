@@ -4,7 +4,11 @@
 
 **Desenvolvimento de produto · Testes iniciais com clientes**
 
-Uma conversa com um cliente pode gerar várias ações para a equipe de vendas. No Psiu, investiguei se o sistema de gestão de relacionamento com clientes (CRM) ajudava os vendedores a transformar mensagens em tarefas e acompanhar os retornos pendentes.
+Minha equipe e eu desenvolvemos o Psiu, um sistema de gestão de relacionamento com clientes (CRM) integrado ao WhatsApp. Criamos a ferramenta para ajudar assessores financeiros a transformar conversas em tarefas e organizar os retornos do dia.
+
+## Das entrevistas ao primeiro protótipo
+
+Nas entrevistas, identificamos demanda por essas funções entre pequenas e médias empresas de assessoria financeira. Outros CRMs já ofereciam recursos semelhantes. Os entrevistados valorizaram a possibilidade de ter uma solução voltada à rotina dessas empresas por um preço mais competitivo. Desenvolvemos um produto mínimo viável (MVP) e começamos a distribuí-lo aos interessados para testes.
 
 ## Primeiro teste na Altronic
 
@@ -19,6 +23,8 @@ A partir desse relato, organizei a próxima rodada de testes em torno de três p
 - **Seleção de clientes** — O vendedor consegue identificar o cliente correto entre os contatos?
 
 O próximo passo é observar se a equipe consegue concluir os retornos do dia com mais agilidade e menos omissões.
+
+A equipe comercial da Altronic tem uma rotina diferente da dos assessores financeiros, nosso público-alvo. Precisamos entender como essa diferença entre o uso observado e os exemplos de treinamento da inteligência artificial afetou o teste. A próxima rodada inclui uma empresa de assessoria financeira.
 
 ---
 

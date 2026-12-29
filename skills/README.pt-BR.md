@@ -33,7 +33,7 @@
 
 Modelagem 3D no Fusion 360, impressão 3D, fundição em areia, montagem mecânica e desenvolvimento de bancadas de testes.
 
-[Aplicação em robótica · Bancada para motores do rover lunar](../projects/aerospace/lunar-rover/README.pt-BR.md)
+[Aplicação em robótica · Testes do sistema de tração do rover lunar](../projects/aerospace/lunar-rover/README.pt-BR.md)
 
 ## Comunicação técnica e comercial
 

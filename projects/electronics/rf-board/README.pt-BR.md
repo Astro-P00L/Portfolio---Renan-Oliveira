@@ -21,17 +21,17 @@ Cada chip reunia **nove harpas de 14 sensores**, um total de 126 estruturas susp
 
 ## Do modelo ao protótipo
 
-Modelei a resposta dos sensores, das cavidades de micro-ondas e dos misturadores de sinal em MATLAB e LTspice. As simulações me ajudaram a estudar o comportamento do circuito de leitura antes da montagem.
+Modelei a resposta dos sensores, das cavidades de micro-ondas e dos misturadores de sinal em MATLAB e LTspice. Antes da montagem, usei as simulações para comparar o comportamento do circuito de leitura na configuração manual original e no novo projeto.
 
-![Modelo do circuito de leitura no LTspice.](../../../assets/06.jpg)
+![Modelo em LTspice do circuito de leitura original, com conexões manuais.](../../../assets/06.jpg)
 
-*Modelo do circuito de leitura no LTspice.*
+*Modelo em LTspice do circuito de leitura original, com conexões manuais.*
 
 ![Montagem experimental em matriz de contatos durante a prototipagem.](../../../assets/05.jpg)
 
 *Montagem experimental em matriz de contatos durante a prototipagem.*
 
-Projetei no KiCad uma placa de circuito impresso com trilhas de impedância controlada. Integrei um **multiplexador 16:1 controlado por Arduino** para selecionar uma das nove harpas sem alterar as conexões físicas do chip.
+Projetei no KiCad uma placa de circuito impresso com trilhas de impedância controlada de **50 Ω**. Integrei um **multiplexador 16:1 controlado por Arduino** para selecionar uma das nove harpas sem alterar as conexões físicas do chip.
 
 ![Disposição dos componentes e traçado das trilhas da placa.](../../../assets/10.jpg)
 

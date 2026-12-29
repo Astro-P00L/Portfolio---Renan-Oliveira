@@ -12,7 +12,7 @@ Criei um programa para processar os registros dos ensaios e facilitar a identifi
 
 ## Resultado
 
-A equipe usou a ferramenta para revisar **mais de 150 horas de registros experimentais**. Isso tornou mais rápida a investigação de possíveis falhas, mesmo nos ensaios de maior duração.
+Usei o programa para revisar **mais de 150 horas de dados experimentais**. Consegui investigar possíveis falhas com mais rapidez, mesmo nos ensaios mais longos. Com base nessa análise, avaliei o desempenho do sistema de propulsão e confirmei à equipe e aos demais envolvidos que o sistema estava pronto para o voo.
 
 [Conheça o trabalho de integração e testes da Mission Possible](../mission-possible/README.pt-BR.md)
 

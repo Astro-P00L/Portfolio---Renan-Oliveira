@@ -12,13 +12,15 @@ O projeto prevê um foguete reutilizável de 12 metros movido a metano e oxigên
 
 ## Seleção de componentes
 
-Avaliei sensores, atuadores, válvulas, módulos de entrada e saída e dispositivos de comunicação. Para cada componente, verifiquei a compatibilidade com o sistema de propulsão e o computador de voo. Documentei os requisitos das interfaces elétricas e revisei as especificações com professores e engenheiros externos.
+Avaliei sensores, atuadores, módulos de entrada e saída e dispositivos de comunicação. Para cada componente, verifiquei a compatibilidade com o sistema de propulsão e o computador de voo. Documentei os requisitos das interfaces elétricas e revisei as especificações com professores e engenheiros externos.
+
+Também projetei o sistema de comunicação, tanto o segmento de solo quanto o de voo. Com o projeto definido, a equipe pôde avançar nas negociações com fornecedores e na montagem do foguete.
 
 ## Parcerias industriais
 
 Apresentei o projeto a empresas e negociei o fornecimento de equipamentos e apoio financeiro. Os requisitos técnicos orientaram as conversas sobre quais componentes cada parceiro poderia fornecer.
 
-**Resultado** — Ajudei a garantir o fornecimento de todas as válvulas e sensores previstos para o primeiro foguete. Também fechei uma parceria com uma empresa de marketing e identifiquei potenciais patrocinadores nas áreas de tecnologia e manufatura.
+**Resultado** — Fechei uma parceria com uma empresa de marketing e identifiquei potenciais patrocinadores nas áreas de tecnologia e manufatura.
 
 ---
 
