@@ -1,6 +1,6 @@
 # An RF switching board for nanosensor measurements
 
-[← All projects](../../../README.md) · **English** · [Português](README.pt-BR.md) · Electronics & energy
+[← All projects](../../../README.md) · **English** · [Português](README.pt-BR.md) · Electronics & instrumentation
 
 **Technical University of Munich (TUM) · Chair of Nano and Quantum Sensors**<br>
 **Bachelor’s thesis in electrical engineering · Grade 1.7 on the German scale**

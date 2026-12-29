@@ -17,12 +17,11 @@ I want to help build the hardware that robots and astronauts will need to work o
 | [WARR · Lunar rover](projects/aerospace/lunar-rover/README.md) | Designed motor-control and communications boards and a fixture for torque testing. |
 | [Elara · Reusable rocket](projects/aerospace/elara/README.md) | Designed the communications system and supported electrical activities. |
 
-## Electronics & energy
+## Electronics & instrumentation
 
 | Project | My contribution |
 | --- | --- |
 | [RF board · TUM thesis](projects/electronics/rf-board/README.md) | Replaced manual rewiring with electronic switching between nine nanosensor arrays. |
-| [Altronic · Solar pumping](projects/electronics/solar-pumping/README.md) | Traced an inverter installation problem to the photovoltaic array configuration. |
 
 ## Prototyping & product development
 
@@ -30,7 +29,7 @@ I want to help build the hardware that robots and astronauts will need to work o
 | --- | --- |
 | [Circular Hackfest](projects/product/ladder-sensors/README.md) | Designed and 3D-printed a sensor enclosure for industrial ladders. |
 | [Robo.Innovate](projects/product/vertical-farm/README.md) | Interviewed potential customers about automating a vertical farm. |
-| [Psiu · Sales CRM](projects/product/psiu/README.md) | Developed a CRM product connected with Whatsapp for finalcial advisors and tested on sales team. |
+| [Psiu · CRM for financial advisors](projects/product/psiu/README.md) | Built a WhatsApp-integrated CRM with my team to help financial advisors manage client conversations and daily tasks. |
 
 ## Education and skills
 

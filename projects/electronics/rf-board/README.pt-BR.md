@@ -1,6 +1,6 @@
 # Placa de radiofrequência para nanossensores
 
-[← Projetos](../../../README.pt-BR.md) · [English](README.md) · **Português** · Eletrônica e energia
+[← Projetos](../../../README.pt-BR.md) · [English](README.md) · **Português** · Eletrônica e instrumentação
 
 **Universidade Técnica de Munique (TUM) · Nano & Quantum Sensors**<br>
 **Trabalho de conclusão de curso em Engenharia Elétrica · Nota 1,7 no sistema alemão**

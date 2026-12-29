@@ -17,12 +17,11 @@ Quero desenvolver os equipamentos de que robôs e astronautas precisam para trab
 | [WARR · Rover lunar](projects/aerospace/lunar-rover/README.pt-BR.md) | Projetei placas de controle e comunicação e apoiei os testes do sistema de tração. |
 | [Elara · Foguete reutilizável](projects/aerospace/elara/README.pt-BR.md) | Projetei o sistema de comunicação em solo e em voo e apoiei a equipe de elétrica. |
 
-## Eletrônica e energia
+## Eletrônica e instrumentação
 
 | Projeto | Minha contribuição |
 | --- | --- |
 | [Placa de RF · TCC na TUM](projects/electronics/rf-board/README.pt-BR.md) | Substituí a troca manual de conexões pela seleção eletrônica de nove conjuntos de nanossensores. |
-| [Altronic · Bombeamento solar](projects/electronics/solar-pumping/README.pt-BR.md) | Identifiquei a causa de uma falha de operação na configuração dos painéis solares. |
 
 ## Prototipagem e desenvolvimento de produto
 
@@ -30,7 +29,7 @@ Quero desenvolver os equipamentos de que robôs e astronautas precisam para trab
 | --- | --- |
 | [Circular Hackfest](projects/product/ladder-sensors/README.pt-BR.md) | Projetei e imprimi em 3D uma cápsula para instalar sensores em escadas industriais. |
 | [Robo.Innovate](projects/product/vertical-farm/README.pt-BR.md) | Entrevistei potenciais clientes sobre a automação de uma fazenda vertical. |
-| [Psiu · CRM para assessores financeiros](projects/product/psiu/README.pt-BR.md) | Desenvolvi com a equipe um CRM integrado ao WhatsApp para assessores financeiros e testei a solução com uma equipe de vendas. |
+| [Psiu · CRM para assessores financeiros](projects/product/psiu/README.pt-BR.md) | Desenvolvi com a equipe um CRM integrado ao WhatsApp para organizar contatos e tarefas de assessores financeiros. |
 
 ## Formação e competências
 
