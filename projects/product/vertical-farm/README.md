@@ -17,9 +17,6 @@ I researched potential buyers and interviewed prospective users about their oper
 ![Robot workspace and vertical growing structure.](../../../assets/19.jpg)
 
 *Robot workspace and vertical growing structure.*
-![Plant holders and equipment mounted on the prototype frame.](../../../assets/20.jpg)
-
-*Plant holders and equipment mounted on the prototype frame.*
 
 ## Presenting the concept
 
