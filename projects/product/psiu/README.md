@@ -4,7 +4,7 @@
 
 **Product development · Early customer trials**
 
-One customer conversation can generate several follow-up tasks. At Psiu, I investigated whether our customer relationship management (CRM) system helped sales representatives turn messages into tasks and keep track of outstanding commitments.
+One customer conversation can generate several follow-up tasks. At Psiu, the team and I investigated whether our customer relationship management (CRM) system helped sales representatives turn messages into tasks and keep track of outstanding commitments. We developed a tool to support financial advisors in managing relationships with clients and tasks that needed to be done on the day. During interviews, we noticed a need for such tools and while other CRMs (already established had similar functionalities), we prioritized the needs of small to medium firms with a more competitive cost. That put us ahead in their point of view, following a MVP product we have started to send the test to people of interest.
 
 ## First trial at Altronic
 
@@ -19,6 +19,8 @@ I translated that feedback into three questions for the next round of testing.
 - **Customer selection** — Can a representative easily identify the right customer among their contacts?
 
 The next step is to observe whether the team can complete daily follow-ups faster and with fewer omissions.
+
+Considering that Altronic was not our persona, we have to understand the lack of overlap of training in the AI used. Nevertheless we have more tests with a financial advisory firm. 
 
 ---
 
