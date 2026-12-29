@@ -12,13 +12,15 @@ The team is developing a 12-meter reusable rocket powered by liquid methane and 
 
 ## Component selection
 
-I evaluated sensors, actuators, valves, I/O modules and communications hardware. I checked each component against the requirements of the propulsion system and flight computer, documented electrical interfaces and reviewed specifications with professors and external engineers.
+I evaluated sensors, actuators, I/O modules and communications hardware. I checked each component against the requirements of the propulsion system and flight computer, documented electrical interfaces and reviewed specifications with professors and external engineers. 
+
+I also designed the communications system, ground and flight, so that the team could follow-through with negotiations and rocket assembly.
 
 ## Industry partnerships
 
 I presented the project to companies and negotiated hardware contributions and financial support. We used the technical requirements to agree on which components each partner could supply.
 
-**Outcome** — I helped secure all the valves and sensors specified for the first rocket. I also established a partnership with a marketing agency and identified potential sponsors in technology and manufacturing.
+**Outcome** — I established a partnership with a marketing agency and identified potential sponsors in technology and manufacturing.
 
 ---
 
