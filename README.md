@@ -15,7 +15,7 @@ I want to help build the hardware that robots and astronauts will need to work o
 | [Mission Possible](projects/aerospace/mission-possible/README.md) | Integrated reaction control hardware and prepared the capsule for structural tests in France. |
 | [Test data analysis](projects/aerospace/test-data/README.md) | Built software to investigate anomalies in **150+ hours** of spacecraft test data. |
 | [WARR · Lunar rover](projects/aerospace/lunar-rover/README.md) | Designed motor-control and communications boards and a fixture for torque testing. |
-| [Elara · Reusable rocket](projects/aerospace/elara/README.md) | Matched electrical requirements to components and helped secure valves and sensors. |
+| [Elara · Reusable rocket](projects/aerospace/elara/README.md) | Designed the communications system and supported electrical activities. |
 
 ## Electronics & energy
 
@@ -30,7 +30,7 @@ I want to help build the hardware that robots and astronauts will need to work o
 | --- | --- |
 | [Circular Hackfest](projects/product/ladder-sensors/README.md) | Designed and 3D-printed a sensor enclosure for industrial ladders. |
 | [Robo.Innovate](projects/product/vertical-farm/README.md) | Interviewed potential customers about automating a vertical farm. |
-| [Psiu · Sales CRM](projects/product/psiu/README.md) | Turned feedback from a sales team into priorities for the next product trial. |
+| [Psiu · Sales CRM](projects/product/psiu/README.md) | Developed a CRM product connected with Whatsapp for finalcial advisors and tested on sales team. |
 
 ## Education and skills
 
