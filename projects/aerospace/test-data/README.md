@@ -8,7 +8,7 @@ How do you find the few intervals that warrant a closer look in a test lasting u
 
 ## The tool I built
 
-I developed a program to process recorded measurements and help engineers identify intervals to examine in more detail.
+I developed a Python program to process recorded measurements and help engineers identify intervals to examine in more detail.
 
 ## Outcome
 

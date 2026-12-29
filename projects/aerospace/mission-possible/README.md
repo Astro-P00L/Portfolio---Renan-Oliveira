@@ -2,7 +2,7 @@
 
 [← All projects](../../../README.md) · **English** · [Português](README.pt-BR.md) · Aerospace & robotics
 
-**The Exploration Company · Munich, Germany, and Toulouse, France · January–December 2024**
+**The Exploration Company · Working Student, Propulsion AIT · Munich, Germany, and Toulouse, France · January–December 2024**
 
 I helped integrate the reaction control system on Mission Possible, an orbital demonstration capsule. My work on the ground included checking pressurized lines for leaks and preparing the spacecraft for vibration and drop tests.
 

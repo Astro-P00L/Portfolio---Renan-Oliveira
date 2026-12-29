@@ -3,7 +3,7 @@
 [← Projetos](../../../README.pt-BR.md) · [English](README.md) · **Português** · Eletrônica e instrumentação
 
 **Universidade Técnica de Munique (TUM) · Nano & Quantum Sensors**<br>
-**Trabalho de conclusão de curso em Engenharia Elétrica · Nota 1,7 no sistema alemão**
+**2025 · TCC em Engenharia Elétrica e de Computação · Nota 1,7 no sistema alemão**
 
 Desenvolvi uma placa que permite selecionar eletronicamente qual conjunto de sensores medir sem desconectar o chip da bancada. A questão central era saber se o sinal manteria a qualidade necessária ao passar pelo circuito de seleção.
 

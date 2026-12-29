@@ -3,7 +3,7 @@
 [← All projects](../../../README.md) · **English** · [Português](README.pt-BR.md) · Electronics & instrumentation
 
 **Technical University of Munich (TUM) · Chair of Nano and Quantum Sensors**<br>
-**Bachelor’s thesis in electrical engineering · Grade 1.7 on the German scale**
+**2025 · Bachelor’s thesis in Electrical and Computer Engineering · Grade 1.7 on the German scale**
 
 I designed a circuit board that lets researchers select a sensor array electronically without disconnecting the chip from the test bench. The key question was whether the signal would retain enough quality for measurement after passing through the switch.
 

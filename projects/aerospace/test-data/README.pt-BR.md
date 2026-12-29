@@ -8,7 +8,7 @@ Como localizar os trechos que merecem investigação em um ensaio de até 30 hor
 
 ## A ferramenta que desenvolvi
 
-Criei um programa para processar os registros dos ensaios e facilitar a identificação dos intervalos que exigiam uma análise mais detalhada.
+Criei um programa em Python para processar os registros dos ensaios e facilitar a identificação dos intervalos que exigiam uma análise mais detalhada.
 
 ## Resultado
 

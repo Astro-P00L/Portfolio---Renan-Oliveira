@@ -2,7 +2,7 @@
 
 [← Projetos](../../../README.pt-BR.md) · [English](README.md) · **Português** · Engenharia aeroespacial e robótica
 
-**The Exploration Company · Munique, Alemanha, e Toulouse, França · Janeiro a dezembro de 2024**
+**The Exploration Company · Estudante contratado, AIT de propulsão · Munique, Alemanha, e Toulouse, França · Janeiro a dezembro de 2024**
 
 Trabalhei na integração do sistema de controle de reação da Mission Possible, cápsula de demonstração orbital. Minha atuação em solo incluiu a verificação de linhas pressurizadas e a preparação da estrutura para ensaios de vibração e queda.
 
