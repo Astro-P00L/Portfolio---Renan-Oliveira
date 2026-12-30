@@ -1,12 +1,18 @@
 // Run node site/build.mjs [output-directory] from the repository root.
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 const dest=path.resolve(process.argv[2]||'dist');
 fs.mkdirSync(dest,{recursive:true});
 const save=(name,text)=>fs.writeFileSync(path.join(dest,name),text);
 const read=f=>fs.readFileSync(f,'utf8').replaceAll('\r','').trim();
+const version=s=>createHash('sha256').update(s).digest('hex').slice(0,10);
 save('.nojekyll','');
-for(const f of ['style.css','ui.js','orbit.svg']) save(f,read('site/'+f));
+const styleCss=read('site/style.css'),uiJs=read('site/ui.js');
+save('style.css',styleCss);
+save('ui.js',uiJs);
+save('orbit.svg',read('site/orbit.svg'));
+const cssVersion=version(styleCss),jsVersion=version(uiJs);
 fs.mkdirSync(path.join(dest,'assets'),{recursive:true});
 const profile='https://github.com/Astro-P00L';
 const base='https://astro-p00l.github.io/Portfolio---Renan-Oliveira/';
@@ -20,7 +26,7 @@ const cut=clean.slice(0,240),sentence=Math.max(cut.lastIndexOf('. '),cut.lastInd
 if(sentence>=140) return cut.slice(0,sentence+1);
 return cut.slice(0,cut.lastIndexOf(' ')).replace(/[,;:]$/,'')+'…';
 };
-const art=(id)=>'<svg viewBox="0 0 600 330" aria-hidden="true"><defs><pattern id="g'+id+'" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#bfeaeb" opacity=".18"/></pattern></defs><path fill="url(#g'+id+')" d="M0 0H600V330H0Z"/><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">'+({
+const art=(id)=>'<svg viewBox="0 0 600 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="g'+id+'" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#bfeaeb" opacity=".18"/></pattern></defs><path fill="url(#g'+id+')" d="M0 0H600V330H0Z"/><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">'+({
 'elara':'<g transform="rotate(34 300 165)"><path d="M275 246V98Q279 55 300 28Q321 55 325 98V246ZM275 98H325M275 210H325M275 178L243 222V250L275 232M325 178L357 222V250L325 232M286 247L280 265H320L314 247M300 278V305M286 277V291M314 277V291"/><circle cx="300" cy="141" r="11"/></g><path opacity=".5" d="M128 220Q130 96 250 83M470 105Q480 235 346 256" stroke-dasharray="6 7"/>',
 })[id]+'</g></svg>';
 for(const pt of [false,true]){
@@ -78,7 +84,7 @@ save(url(id),`<!doctype html>
 <meta property="og:type" content="website"><meta property="og:description" content="${escape(description)}">
 <meta property="og:image" content="${base}assets/${imgs[id]||'11'}.jpg"><meta property="og:site_name" content="Renan Oliveira"><meta property="og:locale" content="${pt?'pt_BR':'en_US'}"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="${canonicalFor(id,false)}"><link rel="alternate" hreflang="pt-BR" href="${canonicalFor(id,true)}"><link rel="alternate" hreflang="x-default" href="${canonicalFor(id,false)}">
-<link rel="icon" href="orbit.svg"><link rel="stylesheet" href="style.css"><script src="ui.js" defer></script>
+<link rel="icon" href="orbit.svg"><link rel="stylesheet" href="style.css?v=${cssVersion}"><script src="ui.js?v=${jsVersion}" defer></script>
 </head><body><a class="skip" href="#main">${t('Skip to content','Pular para o conteúdo')}</a>${nav(id)}<main id="main" class="wrap">${content}</main>${foot}
 <dialog aria-label="${t('Photo gallery','Galeria de fotos')}"><button class="close" aria-label="${t('Close','Fechar')}">×</button><img alt=""><div><button aria-label="${t('Previous','Anterior')}">←</button><span aria-live="polite"></span><button aria-label="${t('Next','Próxima')}">→</button></div></dialog></body></html>`);
 }
@@ -99,7 +105,7 @@ const education=timeline([
 const languages=t('Portuguese · native / English · professional (C1 coursework) / German · professional (DSD II, C1) / Spanish · intermediate (B2.1 coursework) / French · basic','Português · nativo / Inglês · profissional (curso C1) / Alemão · profissional (DSD II, C1) / Espanhol · intermediário (curso B2.1) / Francês · básico');
 const about=`<section class="history" id="experience"><div><div class="eyebrow">01 / ${t('Career','Carreira')}</div><h2>${exp}</h2></div><div>${career}</div></section><section class="history"><div><div class="eyebrow">02 / ${t('Background','Formação')}</div><h2>${t('Education','Educação')}</h2></div><div>${education}<a class="more" href="${url('skills')}">${t('Technical skills and languages','Competências técnicas e idiomas')} →</a></div></section>`;
 const demo=`<div class="mock"><div><mark>Psiu</mark> &nbsp; ${t('Today','Hoje')}</div><p>● WhatsApp &nbsp; · &nbsp; 09:30</p><strong>${t('Review new request','Revisar novo pedido')}</strong><span>${t('Create task','Criar ação')} &nbsp; →</span></div>`;
-const order=['mission-possible','rf-board','test-data','lunar-rover','ladder-sensors','psiu','elara','vertical-farm'];
+const order=['mission-possible','rf-board','test-data','lunar-rover','elara','vertical-farm','ladder-sensors','psiu'];
 list.sort((a,b)=>order.indexOf(a.id)-order.indexOf(b.id));
 const metas={
 'mission-possible':t('The Exploration Company · Working Student · 2024','The Exploration Company · Estudante contratado · 2024'),
@@ -111,13 +117,13 @@ const metas={
 'ladder-sensors':'Hackathon · 2023',
 'psiu':t('Insper · Graduate project','Insper · Projeto de pós-graduação')
 };
-const cards=list.map(({id,g,name,summary},i)=>{
+const cards=list.map(({id,g,name,summary})=>{
 if(id==='lunar-rover')summary=t('Designed control and communications boards and supported drive system testing.',summary);
 if(id==='elara')summary=t('Designed ground and flight communications and reviewed electrical interfaces.','Projetei a comunicação em solo e em voo e revisei interfaces elétricas.');
 if(id==='test-data')name=t('Python for propulsion tests','Python para testes de propulsão');
 if(id==='rf-board')name=t('RF switching for nanosensors','Comutação de RF para nanossensores');
 if(id==='mission-possible')summary=t('Helped integrate propulsion hardware for an orbital capsule and helped prepare structural tests in Toulouse.','Ajudei a integrar componentes de propulsão de uma cápsula orbital e ajudei a preparar ensaios estruturais em Toulouse.');
-return `<a class="card ${i<3?'featured':''}" data-topic="${g}" href="${url(id)}"><div class="cover">${id==='psiu'?demo:imgs[id]?image(imgs[id],''):art(id)}</div><div class="category">${escape(groups[g])}</div><div class="card-meta">${metas[id]}</div><h3>${escape(name)} <span>↗</span></h3><p>${inline(summary)}</p></a>`;
+return `<a class="card" data-topic="${g}" href="${url(id)}"><div class="cover">${id==='psiu'?demo:imgs[id]?image(imgs[id],''):art(id)}</div><div class="category">${escape(groups[g])}</div><div class="card-meta">${metas[id]}</div><h3>${escape(name)} <span>↗</span></h3><p>${inline(summary)}</p></a>`;
 }).join('');
 const filters=[all,t('Aerospace','Aeroespacial'),t('Electronics','Eletrônica'),t('Product','Produto')].map((v,i)=>`<button data-group="${i-1}" aria-pressed="${!i}">${v}</button>`).join('');
 page('index',t('Spacecraft integration & electronics','Integração aeroespacial e eletrônica'),hero+stats+`<section id="projects"><div class="row"><h2>${projects} <sup aria-live="polite">08</sup></h2><div class="filters">${filters}</div></div><div class="cards">${cards}</div></section>`+about,desc);

@@ -16,8 +16,6 @@ for(const btn of filters)btn.onclick=()=>{
   });
   document.querySelector('sup').textContent=String(count).padStart(2,'0');
 };
-const cards=document.querySelector('.cards');
-filters.forEach(btn=>btn.addEventListener('click',()=>cards.classList.toggle('filtered',btn.dataset.group!=='-1')));
 const gallery=[...document.querySelectorAll('figure a')],dialog=document.querySelector('dialog');
 let current=0;
 function show(index){

@@ -36,8 +36,14 @@ for(const page of expectedPages){
 }
 if(htmlFiles.length!==expectedPages.length) fail(`Expected ${expectedPages.length} HTML pages, found ${htmlFiles.length}`);
 const stylesheet=fs.existsSync(path.join(root,'style.css'))?fs.readFileSync(path.join(root,'style.css'),'utf8'):'';
-if(/object-fit\s*:\s*cover/.test(stylesheet)) fail('style.css: image cropping via object-fit: cover is not allowed');
 if(/figure img\{[^}]*max-height/.test(stylesheet)) fail('style.css: figure images must not be height-capped');
+if(!/\.cover\{[^}]*aspect-ratio:1\/1/.test(stylesheet)) fail('style.css: front-page project covers must be square');
+if(!/\.cover>img\{[^}]*object-fit:cover/.test(stylesheet)) fail('style.css: front-page project photos must fill their square covers');
+for(const match of stylesheet.matchAll(/url\(([^)]+)\)/g)){
+  const target=match[1].trim().replace(/^['"]|['"]$/g,'').split(/[?#]/)[0];
+  if(!target||/^(?:data:|https?:)/i.test(target)) continue;
+  if(!fs.existsSync(path.resolve(root,decodeURIComponent(target)))) fail('style.css: missing dependency '+target);
+}
 
 let referenceCount=0,imageCount=0;
 const requiredMarkup=[
@@ -49,8 +55,8 @@ const requiredMarkup=[
   ['canonical URL',new RegExp('<link rel="canonical" href="'+base.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:[^"]*)">')],
   ['skip link',/<a class="skip" href="#main">/],
   ['main landmark',/<main id="main" class="wrap">/],
-  ['stylesheet',/<link rel="stylesheet" href="style.css">/],
-  ['script',/<script src="ui.js" defer><\/script>/]
+  ['stylesheet',/<link rel="stylesheet" href="style\.css\?v=[0-9a-f]+">/],
+  ['script',/<script src="ui\.js\?v=[0-9a-f]+" defer><\/script>/]
 ];
 
 for(const file of htmlFiles){
