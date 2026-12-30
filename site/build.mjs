@@ -38,7 +38,7 @@ const inline=s=>escape(s).replaceAll('&lt;br>','<br>').replace(/\*\*(.+?)\*\*/g,
 if(!/^https?:\/\//.test(href)&&!href.includes('.html')) href=url(href.split('/').at(-2));
 return '<a href="'+href+'">'+label+'</a>';
 });
-const imgs={'mission-possible':'2601','test-data':'13','lunar-rover':'0972','rf-board':'6290','ladder-sensors':'16','vertical-farm':'6387'};
+const imgs={'mission-possible':'2601','test-data':'13','lunar-rover':'0972','rf-board':'6290','ladder-sensors':'16','vertical-farm':'6387','about':'portrait'};
 function jpegSize(file){
 const data=fs.readFileSync(file);let i=2;
 while(i<data.length){
@@ -151,10 +151,16 @@ if(!pt)raw=raw.replace('I tested and supported the electronics  team analyzing t
 let [heading,navLine,...blocks]=raw.trim().split('\n\n'),title=heading.slice(2);
 title=title.replace(' | ',' · ');
 const back=id==='about'?url():url()+'#projects',crumb=id==='about'?t('Home','Início'):projects,eyebrow=id==='about'?t('Profile','Perfil'):escape(groups[g]||t('Background','Formação'));
-let content='<article><a class="back" href="'+back+'">← '+crumb+'</a><div class="eyebrow">'+eyebrow+'</div><h1>'+escape(title)+'</h1>';
+let content='<article><a class="back" href="'+back+'">← '+crumb+'</a><div class="eyebrow">'+eyebrow+'</div>';
+let startBlock=0;
+if(id==='about'){
+const portrait=image('portrait',t('Portrait of Renan Oliveira','Retrato de Renan Oliveira'),false,true);
+content+='<div class="about-hero"><div><h1>'+escape(title)+'</h1><p>'+inline(blocks[0])+'</p><p>'+inline(blocks[1])+'</p></div><figure class="about-portrait">'+portrait+'</figure></div>';
+startBlock=2;
+}else content+='<h1>'+escape(title)+'</h1>';
 if(id==='skills')content+='<p>'+inline(intro.split('\n\n').find(l=>l.startsWith('**')&&l.includes('(TUM)')))+'</p>';
 let firstPhoto=true;
-for(let j=0;j<blocks.length;j++){
+for(let j=startBlock;j<blocks.length;j++){
 if(j===2){
 if(specs[id])content+=metrics(specs[id]);
 if(id==='test-data')content+=chart;
