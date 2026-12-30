@@ -1,6 +1,8 @@
 # Renan M. C. de Oliveira
 
-[English](README.md) · **Português** · [Competências e idiomas](skills/README.pt-BR.md)
+**Portfólio online:** [astro-p00l.github.io/Portfolio---Renan-Oliveira](https://astro-p00l.github.io/Portfolio---Renan-Oliveira/)
+
+[English](README.md) · **Português** · [Sobre mim](about/README.pt-BR.md) · [Competências e idiomas](skills/README.pt-BR.md)
 
 **Engenheiro eletricista | Integração aeroespacial, eletrônica e testes de hardware**
 
@@ -12,7 +14,7 @@ Quero desenvolver os equipamentos de que robôs e astronautas precisam para trab
 
 | Projeto | Minha contribuição |
 | --- | --- |
-| [Mission Possible](projects/aerospace/mission-possible/README.pt-BR.md) | Integrei componentes do sistema de controle de reação e preparei a cápsula para ensaios estruturais na França. |
+| [Mission Possible](projects/aerospace/mission-possible/README.pt-BR.md) | Ajudei a integrar componentes do sistema de controle de reação e preparei a cápsula para ensaios estruturais na França. |
 | [Análise de ensaios](projects/aerospace/test-data/README.pt-BR.md) | Desenvolvi um programa para investigar anomalias em **mais de 150 horas** de dados de ensaios espaciais. |
 | [WARR · Rover lunar](projects/aerospace/lunar-rover/README.pt-BR.md) | Projetei placas de controle e comunicação e apoiei os testes do sistema de tração. |
 | [Elara · Foguete reutilizável](projects/aerospace/elara/README.pt-BR.md) | Projetei o sistema de comunicação em solo e em voo e apoiei a equipe de elétrica. |

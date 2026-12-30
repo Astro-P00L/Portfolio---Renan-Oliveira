@@ -1,0 +1,12 @@
+{
+  "name": "renan-oliveira-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node site/build.mjs",
+    "check": "node site/check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

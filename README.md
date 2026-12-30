@@ -1,6 +1,8 @@
 # Renan M. C. de Oliveira
 
-**English** · [Português](README.pt-BR.md) · [Skills & languages](skills/README.md)
+**Live portfolio:** [astro-p00l.github.io/Portfolio---Renan-Oliveira](https://astro-p00l.github.io/Portfolio---Renan-Oliveira/)
+
+**English** · [Português](README.pt-BR.md) · [About me](about/README.md) · [Skills & languages](skills/README.md)
 
 **Electrical engineer · Spacecraft integration, electronics and hardware testing**
 
@@ -12,7 +14,7 @@ I want to help build the hardware that robots and astronauts will need to work o
 
 | Project | My contribution |
 | --- | --- |
-| [Mission Possible](projects/aerospace/mission-possible/README.md) | Integrated reaction control hardware and prepared the capsule for structural tests in France. |
+| [Mission Possible](projects/aerospace/mission-possible/README.md) | Helped integrate reaction control hardware and prepared the capsule for structural tests in France. |
 | [Test data analysis](projects/aerospace/test-data/README.md) | Built software to investigate anomalies in **150+ hours** of spacecraft test data. |
 | [WARR · Lunar rover](projects/aerospace/lunar-rover/README.md) | Designed motor-control and communications boards and a fixture for torque testing. |
 | [Elara · Reusable rocket](projects/aerospace/elara/README.md) | Designed the communications system and supported electrical activities. |

@@ -12,7 +12,7 @@ Criei um programa em Python para processar os registros dos ensaios e facilitar 
 
 ## Resultado
 
-Usei o programa para revisar **mais de 150 horas de dados experimentais**. Consegui investigar possíveis falhas com mais rapidez, mesmo nos ensaios mais longos. Com base nessa análise, avaliei o desempenho do sistema de propulsão e confirmei à equipe e aos demais envolvidos que o sistema estava pronto para o voo.
+Usei o programa para revisar **mais de 150 horas de dados experimentais**. Consegui investigar possíveis falhas com mais rapidez, mesmo nos ensaios mais longos. Usei a análise para apoiar a equipe na avaliação do desempenho do sistema de propulsão.
 
 [Conheça o trabalho de integração e testes da Mission Possible](../mission-possible/README.pt-BR.md)
 
