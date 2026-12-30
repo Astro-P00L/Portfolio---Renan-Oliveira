@@ -20,4 +20,4 @@ Participei ainda de projetos de desenvolvimento de produto, incluindo Psiu, Robo
 
 Estou baseado em São Paulo, Brasil, e tenho interesse em integração aeroespacial, desenvolvimento de hardware e engenharia de testes. Quero ajudar a desenvolver os equipamentos de que robôs e astronautas precisam para trabalhar na Lua e no espaço.
 
-[Ver projetos](index.html#projects) · [Competências técnicas e idiomas](skills-pt.html)
+[Ver projetos](index-pt.html#projects) · [Competências técnicas e idiomas](skills-pt.html)
