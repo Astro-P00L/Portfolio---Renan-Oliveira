@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://astro-p00l.github.io/Portfolio---Renan-Oliveira/sitemap.xml
