@@ -99,7 +99,7 @@ const education=timeline([
 const languages=t('Portuguese · native / English · professional (C1 coursework) / German · professional (DSD II, C1) / Spanish · intermediate (B2.1 coursework) / French · basic','Português · nativo / Inglês · profissional (curso C1) / Alemão · profissional (DSD II, C1) / Espanhol · intermediário (curso B2.1) / Francês · básico');
 const about=`<section class="history" id="experience"><div><div class="eyebrow">01 / ${t('Career','Carreira')}</div><h2>${exp}</h2></div><div>${career}</div></section><section class="history"><div><div class="eyebrow">02 / ${t('Background','Formação')}</div><h2>${t('Education','Educação')}</h2></div><div>${education}<a class="more" href="${url('skills')}">${t('Technical skills and languages','Competências técnicas e idiomas')} →</a></div></section>`;
 const demo=`<div class="mock"><div><mark>Psiu</mark> &nbsp; ${t('Today','Hoje')}</div><p>● WhatsApp &nbsp; · &nbsp; 09:30</p><strong>${t('Review new request','Revisar novo pedido')}</strong><span>${t('Create task','Criar ação')} &nbsp; →</span></div>`;
-const order=['mission-possible','rf-board','test-data','lunar-rover','elara','vertical-farm','ladder-sensors','psiu'];
+const order=['mission-possible','rf-board','test-data','lunar-rover','ladder-sensors','psiu','elara','vertical-farm'];
 list.sort((a,b)=>order.indexOf(a.id)-order.indexOf(b.id));
 const metas={
 'mission-possible':t('The Exploration Company · Working Student · 2024','The Exploration Company · Estudante contratado · 2024'),
