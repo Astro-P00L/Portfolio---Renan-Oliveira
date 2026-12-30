@@ -35,6 +35,9 @@ for(const page of expectedPages){
   if(!fs.existsSync(path.join(root,page))) fail('Missing required page: '+page);
 }
 if(htmlFiles.length!==expectedPages.length) fail(`Expected ${expectedPages.length} HTML pages, found ${htmlFiles.length}`);
+const stylesheet=fs.existsSync(path.join(root,'style.css'))?fs.readFileSync(path.join(root,'style.css'),'utf8'):'';
+if(/object-fit\s*:\s*cover/.test(stylesheet)) fail('style.css: image cropping via object-fit: cover is not allowed');
+if(/figure img\{[^}]*max-height/.test(stylesheet)) fail('style.css: figure images must not be height-capped');
 
 let referenceCount=0,imageCount=0;
 const requiredMarkup=[

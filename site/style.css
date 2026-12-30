@@ -1,6 +1,6 @@
 *{box-sizing:border-box}
 :root{color-scheme:dark;--bg:#101214;--ink:#f6f7f4;--muted:#b4babf;--line:#323739;--acid:#d0fa70}
-img{max-width:100%;height:auto}
+img{max-width:100%;width:auto;height:auto}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif;margin:0}
 .wrap{width:min(89%,1220px);margin:auto}
 header{border-bottom:1px solid var(--line)}
@@ -61,7 +61,7 @@ article h2{font-size:30px;margin-top:44px}
 article p,li{margin:18px 0;color:#d0d5d7}
 article strong{color:var(--ink)}
 figure{margin:30px 0}
-figure img{display:block;max-width:100%;max-height:640px;border-radius:10px;margin:auto}
+figure img{display:block;max-width:100%;border-radius:10px;margin:auto}
 figcaption{font-size:14px;text-align:center;color:var(--muted);margin-top:10px}
 .next{display:block;border-top:1px solid var(--line);padding-top:26px;margin-top:48px}
 @media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}.slide img{aspect-ratio:1;object-position:center}.slide span{font-size:12px}.actions{gap:14px;font-size:14px}.cta{padding:12px 15px}.hero h1{font-size:72px}}
@@ -135,7 +135,6 @@ article .metrics{margin:28px 0}
 article .metrics dt{font-size:28px}
 article .metrics dd{font-size:13px}
 article>p:first-of-type strong{font-size:15px;color:#b4cce2;font-weight:500}
-article>figure img{max-height:460px}
 figure a{cursor:zoom-in}
 .photos{columns:2;column-gap:18px;margin:24px 0}
 .photos figure{break-inside:avoid;margin:0 0 18px;page-break-inside:avoid}
@@ -143,7 +142,7 @@ figure a{cursor:zoom-in}
 .photos figcaption{text-align:left;font-size:13px}
 dialog{border:1px solid #345069;background:var(--bg);color:white;padding:14px;border-radius:14px;max-width:94vw}
 dialog::backdrop{background:#01060dee}
-dialog img{display:block;max-width:84vw;max-height:73vh;margin:auto}
+dialog img{display:block;width:auto;height:auto;max-width:84vw;max-height:73vh;margin:auto}
 dialog div{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:12px;font-size:14px}
 dialog button{font-size:24px;background:#102535;border-radius:50%;width:44px;height:44px;flex:none}
 .close{position:absolute;top:18px;right:18px}
